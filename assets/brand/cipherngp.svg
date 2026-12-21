@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img">
+  <title>CipherNGP badge</title>
+  <rect x="4" y="4" width="152" height="152" rx="34" fill="#10172b" stroke="#39496e" stroke-width="4"/>
+  <path d="M49 23h63l9 9v91l-10 14H51l-12-12V34Z" fill="#aab8da" stroke="#e6efff" stroke-width="4"/>
+  <path d="M51 38h58v47H51z" fill="#243858" stroke="#344f76" stroke-width="4"/>
+  <path d="M57 71l9-11 7 7 13-15 12 13v13H57z" fill="#58dda5"/>
+  <path d="M61 101h7v7h7v7h-7v7h-7v-7h-7v-7h7z" fill="#243858"/>
+  <circle cx="93" cy="115" r="5.5" fill="#925df0"/><circle cx="106" cy="105" r="5.5" fill="#4a55ae"/>
+  <path d="M61 29h38" stroke="#4a618b" stroke-width="2"/><path d="M78 128h12" stroke="#4a618b" stroke-width="2"/>
+</svg>
