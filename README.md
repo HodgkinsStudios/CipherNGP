@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/cipherngp.svg" width="144" height="144" alt="CipherNGP handheld badge" />
+  <img src="assets/brand/cipherngp.png" width="144" alt="CipherNGP logo" />
 </p>
 <h1 align="center">CipherNGP</h1>
 <p align="center"><strong>Neo Geo Pocket and Neo Geo Pocket Color emulation for Linux</strong><br />C++20 core · SDL2 desktop · Headless CLI and C ABI</p>
