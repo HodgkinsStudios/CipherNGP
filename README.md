@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/cipherngp.png" width="144" alt="CipherNGP logo" />
+  <img src="assets/brand/cipherngp.png" width="460" alt="CipherNGP logo" />
 </p>
 <h1 align="center">CipherNGP</h1>
 <p align="center"><strong>Neo Geo Pocket and Neo Geo Pocket Color emulation for Linux</strong><br />C++20 core · SDL2 desktop · Headless CLI and C ABI</p>
@@ -22,9 +22,15 @@ CipherNGP is a Neo Geo Pocket and Neo Geo Pocket Color emulator for Linux. It co
 
 **Platform support:** Linux (available), Windows and macOS (coming soon).
 
-## Desktop experience
+## Features
 
-Open or drag in an authorized cartridge image, choose the console mode, manage save slots and flash saves, and adjust display, speed and audio settings. The desktop offers windowed or fullscreen display, rewind and a screenshot command. ZIP input is supported in the desktop application.
+- Neo Geo Pocket and Neo Geo Pocket Color console modes.
+- TLCS-900/H and Z80 emulation, 160×152 display and stereo PSG/DAC audio.
+- Built-in firmware HLE and optional user-supplied BIOS.
+- SDL2 desktop interface with drag-and-drop and ZIP cartridge loading.
+- Save states, flash saves, rewind, speed controls and screenshots.
+- Windowed and fullscreen display with configurable audio and video settings.
+- Headless CLI, shared C ABI library and ROM-free regression tests.
 
 ## Compatibility
 
@@ -42,12 +48,17 @@ See the [full compatibility report](docs/COMPATIBILITY.md) and [per-image SHA-25
 ## Quick start
 
 ```bash
+sudo apt update
 sudo apt install build-essential zlib1g-dev libsdl2-2.0-0
 make -j2 all
 ./build/cipherngp
 ```
 
 Open your own `.ngp`, `.ngc`, `.npc` or single-game `.zip` in **File → Open ROM**. For CMake, optional runtime libraries and headless usage, see [Build from source](docs/BUILDING.md).
+
+## Project status
+
+CipherNGP v0.1.0 is an early release developed by **HodgkinsStudios**. Firmware HLE remains incomplete, and link-cable behavior is stubbed. See the [release notes](docs/CHANGELOG.md) for limitations.
 
 ## Attribution
 
