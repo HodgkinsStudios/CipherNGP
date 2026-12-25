@@ -2,6 +2,8 @@
 
 ## v0.1.0 startup sweep
 
+Compatibility testing used the ROM collection available to HodgkinsStudios at the time of testing. The collection is not exhaustive; additional games, regional releases, revisions, translations, prototypes and homebrew may remain untested. All reported compatibility percentages apply only to the tested collection.
+
 | Status | Unique cartridge images | Share |
 | --- | ---: | ---: |
 | PASS | 33 | 86.84% |
