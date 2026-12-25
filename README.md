@@ -34,6 +34,8 @@ CipherNGP is a Neo Geo Pocket and Neo Geo Pocket Color emulator for Linux. It co
 
 ## Compatibility
 
+Compatibility testing used the ROM collection available to HodgkinsStudios at the time of testing. The collection is not exhaustive; additional games, regional releases, revisions, translations, prototypes and homebrew may remain untested. All reported compatibility percentages apply only to the tested collection.
+
 | Startup result | Unique cartridge images | Share |
 | --- | ---: | ---: |
 | PASS | 33 | 86.84% |
