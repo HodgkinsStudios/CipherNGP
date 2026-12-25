@@ -1,5 +1,7 @@
 # CipherNGP documentation
 
+Reference material for users, developers and compatibility testing. Start with the user guide for desktop operation or the build guide for source compilation.
+
 | Document | Contents |
 | --- | --- |
 | [User guide](USER_GUIDE.md) | Opening games, controls, saves and user data |
