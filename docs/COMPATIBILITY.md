@@ -15,12 +15,12 @@ This collection contained **44 cartridge occurrences** across 38 ZIP files and s
 
 ## Methodology
 
-- **System:** user-supplied CipherNGP, default Auto model and built-in HLE firmware. Fresh in-memory load, no save data, patches, external BIOS, or game-specific core changes for the baseline. Patches/retests, if any, are explicitly listed in the evidence.
+- **System:** CipherNGP v0.1.0, default Auto model and built-in HLE firmware. Fresh in-memory load, no save data, patches, external BIOS, or game-specific core changes for the baseline. Patches/retests, if any, are explicitly listed in the evidence.
 - **Inputs:** original uncompressed cartridge bytes; SHA-256 is taken over the complete unmodified image. ZIPs were enumerated instead of hashing the wrapper as a game. The separate CRC32 is for convenience.
 - **Initial pass:** 1,200 emulated frames at neutral controls. Additional bounded profiles use ordinary button press/release or longer observation, as listed in the evidence. Times refer to emulated frame counts and not host performance.
 - **Evidence:** frame captures were visually reviewed, then reduced to screen description, frame number, ROM hash, RGB hash and replay controls. The CSV carries each chosen witness’s complete input schedule. The RGB hash uses the entire unscaled 160×152 frame, packed RGB24 (strip the PPM header before comparing).
 - **Core build fingerprints:** `0a014b4853ed08889c6f392aed57ad862522f4ec6445911d44aafc9c21b9c05c` Library file hashes identify the recorded test binaries and can vary with compilation environment; retained ROM/frame hashes are the checks for reproducing a witness. The documented Make build uses GNU C++20 and `-O3`.
-- **Status:** `INCONCLUSIVE` means bounded routes did not establish a recognizable milestone, not a broken dump. `GRAPHICS_FAIL` requires visible corruption severe enough to block that milestone. `LOAD_FAIL`, `BOOT_FAIL`, `CRASH` and `TIMEOUT` are separate failure modes. `NOT_RUN` means no reviewed pass was available in a partial checkpoint.
+- **Status:** `INCONCLUSIVE` means bounded routes did not establish a recognizable milestone, not a broken dump. `GRAPHICS_FAIL` requires visible corruption severe enough to block that milestone. `LOAD_FAIL`, `BOOT_FAIL`, `CRASH` and `TIMEOUT` are separate failure modes. `NOT_RUN` means no reviewed pass was available in an incomplete test run.
 
 Reproduce the initial capture from a release build and your own cartridge dump:
 
@@ -29,7 +29,7 @@ python3 scripts/sweep_startup.py /path/to/game.ngc --lib build/libcipherngp.so \
   --profile neutral --frames 1200 --out /path/to/private-capture
 ```
 
-The [CSV](COMPATIBILITY.csv) includes SHA-256, CRC32, startup evidence frame, witness RGB SHA-256, observation and every duplicate source occurrence. To reproduce a chosen witness, replace the command’s frame budget with that numbered witness frame. For non-neutral routes, append the CSV row’s `--pulse BEGIN END MASK` arguments. Intervals are half-open, frame-numbered from 1; `0x10` is A, `0x20` is B and `0x40` is Option. A checkpoint contains the additional bounded routes as separate evidence. Neither the distribution nor the checkpoint contains game bytes, BIOS data or game image captures. [Title reference notes](SCREEN_REFERENCES.md) distinguish a partially rendered title from a verified title on selected cases.
+The [CSV](COMPATIBILITY.csv) includes SHA-256, CRC32, startup evidence frame, witness RGB SHA-256, observation and every duplicate source occurrence. To reproduce a chosen witness, replace the command’s frame budget with that numbered witness frame. For non-neutral routes, append the CSV row’s `--pulse BEGIN END MASK` arguments. Intervals are half-open, frame-numbered from 1; `0x10` is A, `0x20` is B and `0x40` is Option. Additional bounded test routes are retained as separate evidence. Game bytes, BIOS data and game image captures are excluded from the distribution and evidence archives. [Title reference notes](SCREEN_REFERENCES.md) distinguish a partially rendered title from a verified title on selected cases.
 
 ## Per-ROM summary
 
