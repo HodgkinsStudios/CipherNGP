@@ -20,6 +20,8 @@
 
 CipherNGP is a Neo Geo Pocket and Neo Geo Pocket Color emulator for Linux. It combines a TLCS-900/H and Z80 emulation core, a 160×152 color/monochrome display, stereo PSG/DAC emulation, a desktop application and a headless runner. Built-in high-level firmware emulation is available without an original BIOS dump.
 
+**Platform support:** Linux (available), Windows and macOS (coming soon).
+
 ## Desktop experience
 
 Open or drag in an authorized cartridge image, choose the console mode, manage save slots and flash saves, and adjust display, speed and audio settings. The desktop offers windowed or fullscreen display, rewind and a screenshot command. ZIP input is supported in the desktop application.
