@@ -1,6 +1,6 @@
 # Startup screen identification references
 
-These public Libretro project thumbnails were used only as visual references, not as timing, revision, or physical-hardware accuracy oracles. No reference files are distributed by CipherNGP. Independent local frame hashes and observed outcomes are in the [compatibility report](COMPATIBILITY.md).
+These public Libretro project thumbnails were used only as visual references, not as evidence of timing accuracy, revision equivalence or physical-hardware fidelity. No reference files are distributed by CipherNGP. Independent local frame hashes and observed outcomes are in the [compatibility report](COMPATIBILITY.md).
 
 - [Big Bang Pro Wrestling title](https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Big%20Bang%20Pro%20Wrestling%20%28Japan%29%20%28En%2CJa%29.png): the printed title and lower branding are expected on the Press A screen.
 - [Crush Roller title](https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo_Pocket_Color/master/Named_Titles/Crush%20Roller%20%28World%29%20%28En%2CJa%29.png): the title lettering should appear across the yellow paw.
