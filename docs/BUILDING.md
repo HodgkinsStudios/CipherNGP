@@ -1,4 +1,4 @@
-# Build CipherNGP
+# Building CipherNGP from source
 
 CipherNGP uses C++20 and builds a Linux desktop application, a headless runner and a shared C ABI library. On Ubuntu or Debian:
 
@@ -18,7 +18,7 @@ ctest --test-dir build-cmake --output-on-failure
 ./build-cmake/cipherngp
 ```
 
-Use `-DCIPHERNGP_BUILD_GUI=OFF` for headless-only builds and `-DCIPHERNGP_BUILD_TESTS=OFF` to skip generating test targets. The packaged source version is separate from shared library ABI 1.
+Use `-DCIPHERNGP_BUILD_GUI=OFF` for headless-only builds and `-DCIPHERNGP_BUILD_TESTS=OFF` to skip generating test targets. The application version and shared library ABI version (1) are independent.
 
 ## Make
 
@@ -28,7 +28,9 @@ make -j2 all            # library, CLI, desktop and ROM-free tests
 make -j2 cli test      # skips the desktop frontend
 ```
 
-Example headless run with your own cartridge image:
+## Headless execution
+
+Example using a legally obtained cartridge image:
 
 ```bash
 ./build/cipherngp_cli --frames 120 --screenshot /tmp/cipherngp.ppm /path/to/game.ngc
